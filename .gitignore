@@ -1,0 +1,25 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build & Deploy
+dist/
+build/
+deploy/
+
+# Mac OS
+.DS_Store
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Security (from Rules)
+.env
+.env.local
+*.pem
+*.key
+config.secret.js
+credentials/
+.ssh_temp/
